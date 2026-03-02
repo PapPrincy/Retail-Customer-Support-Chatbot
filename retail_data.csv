@@ -1,0 +1,51 @@
+Transaction_ID,Customer_ID,Product_Brand,Product_Type,Feedback,products,Name,Order_Status
+T001,C1001,Samsung,Electronics,Great quality and fast delivery,Phone,John Smith,Shipped
+T002,C1002,Nike,Footwear,Good quality but took long to deliver,Shoes,Sarah Johnson,Pending
+T003,C1003,Sony,Electronics,Excellent product amazing experience,Headphones,Michael Brown,Shipped
+T004,C1004,Adidas,Footwear,Average quality could be better,Shoes,Emily White,Delivered
+T005,C1005,LG,Electronics,Very satisfied with purchase,TV,Robert Davis,Pending
+T006,C1006,Puma,Footwear,Good shoes comfortable to wear,Shoes,Jessica Wilson,Delivered
+T007,C1007,Apple,Electronics,Outstanding quality highly recommend,Laptop,James Martinez,Delivered
+T008,C1008,Reebok,Footwear,Nice product good value for money,Shoes,Patricia Taylor,Processing
+T009,C1009,HP,Electronics,Good performance decent price,Computer,Linda Anderson,Delivered
+T010,C1010,New Balance,Footwear,Excellent fit very comfortable,Shoes,Barbara Thomas,Pending
+T011,C1011,Dell,Electronics,Perfect for work great specifications,Laptop,Christopher Lee,Shipped
+T012,C1012,Skechers,Footwear,Good quality affordable price,Shoes,Mary Jones,Shipped
+T013,C1013,Lenovo,Electronics,Good value solid performance,Tablet,Joseph Garcia,Processing
+T014,C1014,ASICS,Footwear,Very good quality professional grade,Shoes,Nancy Rodriguez,Delivered
+T015,C1015,Canon,Electronics,Excellent camera quality amazing results,Camera,Kevin Martinez,Cancelled
+T016,C1016,Clarks,Footwear,Comfortable shoes good for daily use,Shoes,Karen Hernandez,Shipped
+T017,C1017,Nikon,Electronics,Great camera professional quality,Camera,Paul Lopez,Cancelled
+T018,C1018,Timberland,Footwear,Durable boots excellent quality,Shoes,Susan Clark,Pending
+T019,C1019,Fujifilm,Electronics,Good camera quality reasonable price,Camera,Mark Lewis,Processing
+T020,C1020,Crocs,Footwear,Unique design very comfortable,Shoes,Donna Hall,Cancelled
+T021,C1021,Panasonic,Electronics,Reliable product good quality,TV,George Walker,Processing
+T022,C1022,Converse,Footwear,Classic shoes good style,Shoes,Dorothy Young,Pending
+T023,C1023,Sharp,Electronics,Good quality decent performance,Refrigerator,Paul King,Pending
+T024,C1024,Vans,Footwear,Cool design comfortable shoes,Shoes,Ashley Wright,Shipped
+T025,C1025,Toshiba,Electronics,Average quality decent value,Laptop,Ryan Scott,Shipped
+T026,C1026,Birkenstock,Footwear,Premium quality very comfortable,Sandals,Deborah Green,Delivered
+T027,C1027,Whirlpool,Electronics,Great appliance works perfectly,Washing Machine,Justin Adams,Shipped
+T028,C1028,Merrell,Footwear,Excellent hiking shoes great quality,Shoes,Kimberly Nelson,Delivered
+T029,C1029,Haier,Electronics,Good value budget friendly,Refrigerator,Samuel Peterson,Processing
+T030,C1030,Saucony,Footwear,Great running shoes comfortable,Shoes,Stephanie Cooper,Delivered
+T031,C1031,Godrej,Electronics,Reliable product good quality,Microwave,Zachary Mills,Shipped
+T032,C1032,Dr. Martens,Footwear,Classic durable boots excellent,Boots,Catherine Rogers,Pending
+T033,C1033,Bosch,Electronics,Premium quality excellent performance,Refrigerator,David Peterson,Processing
+T034,C1034,Clarks,Footwear,Comfortable elegant design,Shoes,Samantha Reed,Cancelled
+T035,C1035,Siemens,Electronics,Great quality excellent durability,Washing Machine,Andrew Morgan,Delivered
+T036,C1036,Keen,Footwear,Sturdy outdoor shoes great quality,Shoes,Carolyn Bell,Pending
+T037,C1037,Philips,Electronics,Good quality reliable performance,Mixer,Tyler Rivera,Pending
+T038,C1038,Salomon,Footwear,Professional grade hiking boots,Boots,Sarah Campbell,Processing
+T039,C1039,AEG,Electronics,Premium quality elegant design,Oven,Jeremy Parker,Processing
+T040,C1040,Vionic,Footwear,Orthopedic shoes very comfortable,Sandals,Diane Edwards,Processing
+T041,C1041,Miele,Electronics,Excellent quality premium performance,Dishwasher,Aaron Collins,Processing
+T042,C1042,Rockport,Footwear,Professional shoes comfortable elegant,Shoes,Stephanie Reyes,Shipped
+T043,C1043,Electrolux,Electronics,Great quality durable design,Washing Machine,Jose Stewart,Delivered
+T044,C1044,Sperry,Footwear,Nautical style comfortable shoes,Shoes,Catherine Morris,Cancelled
+T045,C1045,Candy,Electronics,Good value budget friendly,Dryer,Frank Rogers,Cancelled
+T046,C1046,Ecco,Footwear,Premium Danish design excellent quality,Shoes,Diane Murphy,Delivered
+T047,C1047,Arçelik,Electronics,Reliable product good quality,Refrigerator,Ethan Cooper,Processing
+T048,C1048,Cole Haan,Footwear,Stylish professional shoes,Shoes,Theresa Peterson,Pending
+T049,C1049,Vestel,Electronics,Decent quality budget friendly,TV,Mason Rogers,Pending
+T050,C1050,Geox,Footwear,Breathable shoes comfortable design,Shoes,Natalie Mills,Cancelled
